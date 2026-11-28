@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="1200" alt="OpenCognit — You think. They build." src="assets/banner.jpg" />
+<img width="1200" alt="OpenCognit — The ADE for your coding agents." src="assets/banner.jpg" />
 
 # OpenCognit Desktop
 
-**You think. They build.**
+**The ADE for your coding agents.**
 
 Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side — locally, with the subscriptions you already have.
 
@@ -32,22 +32,33 @@ Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side — locally, wi
   <sub><b>Neurons</b> — every agent is a ring at the folder it works in; pulses run along the branches in its colour</sub>
 </p>
 
+## One harness for every agent
+
+<p align="center">
+  <img src="assets/screens/harness.jpg" width="900" alt="Harness: what flows into every agent, graded A to D" />
+</p>
+
+Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top:
+the same `AGENTS.md`, the same MCP servers and the same guardrails for every agent — and a **grade from A to D**
+that tells you when something is off: an `AGENTS.md` that's too large, references to files that no longer exist,
+a tool missing in one CLI, outdated decisions in the project memory. One click hands the cleanup to an agent.
+
 <table>
   <tr>
     <td width="50%"><img src="assets/screens/grid.jpg" alt="Grid" /><br /><b>Grid</b> — every agent in a real terminal, side by side</td>
     <td width="50%"><img src="assets/screens/orchestrator.jpg" alt="Orchestrator" /><br /><b>Orchestrator</b> — describe a goal, it hands out the work</td>
   </tr>
   <tr>
-    <td><img src="assets/screens/atlas.jpg" alt="Atlas" /><br /><b>Atlas</b> — your project as a brain map: which agent works in which area</td>
-    <td><img src="assets/screens/layers.jpg" alt="Layers" /><br /><b>Layers</b> — agents, project areas and outcome at a glance</td>
+    <td><img src="assets/screens/control-room.jpg" alt="Control room" /><br /><b>Control room</b> — what needs you, running tasks, results and conflicts at a glance</td>
+    <td><img src="assets/screens/terminal.jpg" alt="Terminal" /><br /><b>Terminal</b> — your own shell below the agents, in the same project</td>
   </tr>
   <tr>
-    <td><img src="assets/screens/guardrails.jpg" alt="Guardrails" /><br /><b>Guardrails</b> — risky commands wait for your OK</td>
-    <td><img src="assets/screens/tasks.jpg" alt="Task wall" /><br /><b>Task wall</b> — every task traced from start to commit</td>
+    <td><img src="assets/screens/guardrails.jpg" alt="Guardrails" /><br /><b>Guardrails</b> — risky commands wait for your OK, or run in autonomous mode</td>
+    <td><img src="assets/screens/usage.jpg" alt="Usage" /><br /><b>Usage</b> — tokens of every CLI from local logs, with API value</td>
   </tr>
   <tr>
     <td><img src="assets/screens/preview.jpg" alt="Preview" /><br /><b>Live preview</b> — the result right next to your agents</td>
-    <td><img src="assets/screens/editor.jpg" alt="Editor" /><br /><b>Editor & Git</b> — review and commit without a second app</td>
+    <td><img src="assets/screens/atlas.jpg" alt="Atlas" /><br /><b>Atlas</b> — your project as a brain map: which agent works in which area</td>
   </tr>
 </table>
 
