@@ -58,6 +58,10 @@ a tool missing in one CLI, outdated decisions in the project memory. One click h
     <td><img src="assets/screens/preview.jpg" alt="Preview" /><br /><b>Live preview</b> — the result right next to your agents</td>
     <td><img src="assets/screens/atlas.jpg" alt="Atlas" /><br /><b>Atlas</b> — your project as a brain map: which agent works in which area</td>
   </tr>
+  <tr>
+    <td><img src="assets/screens/code-graph.jpg" alt="Code graph" /><br /><b>Code graph</b> — functions, calls and imports as a map, built locally with <a href="https://github.com/Graphify-Labs/graphify">Graphify</a></td>
+    <td><img src="assets/screens/styles.jpg" alt="Styles" /><br /><b>Three looks</b> — OpenCognit, Graphit and Light</td>
+  </tr>
 </table>
 
 ## About
