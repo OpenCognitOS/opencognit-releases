@@ -18,7 +18,7 @@ Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side — locally, wi
 **macOS** (Apple Silicon, beta) — in Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
 
 
-⭐ **Like it? [Star OpenCognit on GitHub](https://github.com/Panto92/Opencognit)** — it helps others find it.
+⭐ **Like it? [Star OpenCognit on GitHub](https://github.com/OpenCognit/OpenCognit)** — it helps others find it.
 
 </div>
 
@@ -99,9 +99,9 @@ The app checks this page for new versions and offers updates itself — nothing 
 
 ## Feedback & bugs
 
-- **Bug report:** [open an issue](https://github.com/Panto92/Opencognit/issues/new/choose) with what you
+- **Bug report:** [open an issue](https://github.com/OpenCognit/OpenCognit/issues/new/choose) with what you
   did, what you expected, your OS, CLI and OpenCognit version.
-- **Questions and ideas:** [Discussions](https://github.com/Panto92/Opencognit/discussions) or the
+- **Questions and ideas:** [Discussions](https://github.com/OpenCognit/OpenCognit/discussions) or the
   [Discord](https://discord.gg/xASbhwdaS).
 
 ---
