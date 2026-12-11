@@ -25,9 +25,9 @@ Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side �
 ---
 
 <p align="center">
-  <img src="assets/screens/neurons.webp" width="820" alt="Neurons: agents as rings, pulses in their colour" />
+  <img src="assets/screens/neurons.webp" width="820" alt="Neurons: your code as a map, agents working on it" />
   <br />
-  <sub><b>Neurons</b> — every agent is a ring at the folder it works in; pulses run along the branches in its colour</sub>
+  <sub><b>Neurons</b> — your code as a map, grouped by imports; agents show up where they work, and you see two of them on the same file before it becomes a conflict</sub>
 </p>
 
 ## One harness for every agent
