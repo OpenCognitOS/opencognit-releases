@@ -11,7 +11,7 @@ Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side �
 [![Latest release](https://img.shields.io/github/v/release/OpenCognitOS/opencognit-releases?color=d8b46a&label=release)](https://github.com/OpenCognitOS/opencognit-releases/releases/latest)
 [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopencognit.com%2Fstats.json&query=%24.downloads&label=downloads&color=d8b46a)](https://github.com/OpenCognitOS/opencognit-releases/releases)
 [![Website](https://img.shields.io/badge/website-opencognit.com-d8b46a)](https://opencognit.com)
-[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/xASbhwdaS)
+[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/tETGphzjwF)
 
 **[⬇ Download for Linux](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-x86_64.AppImage)** · **[⬇ Download for Windows](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-windows-setup.exe)** · [.deb](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-amd64.deb) · [All releases](https://github.com/OpenCognitOS/opencognit-releases/releases)
 
@@ -102,7 +102,7 @@ The app checks this page for new versions and offers updates itself — nothing 
 - **Bug report:** [open an issue](https://github.com/OpenCognit/OpenCognit/issues/new/choose) with what you
   did, what you expected, your OS, CLI and OpenCognit version.
 - **Questions and ideas:** [Discussions](https://github.com/OpenCognit/OpenCognit/discussions) or the
-  [Discord](https://discord.gg/xASbhwdaS).
+  [Discord](https://discord.gg/tETGphzjwF).
 
 ---
 
