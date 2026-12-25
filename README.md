@@ -47,20 +47,20 @@ a tool missing in one CLI, outdated decisions in the project memory. One click h
     <td width="50%"><img src="assets/screens/orchestrator.jpg" alt="Orchestrator" /><br /><b>Orchestrator</b> — describe a goal, it hands out the work</td>
   </tr>
   <tr>
-    <td><img src="assets/screens/control-room.jpg" alt="Control room" /><br /><b>Control room</b> — what needs you, running tasks, results and conflicts at a glance</td>
-    <td><img src="assets/screens/terminal.jpg" alt="Terminal" /><br /><b>Terminal</b> — your own shell below the agents, in the same project</td>
-  </tr>
-  <tr>
+    <td><img src="assets/screens/tasks.jpg" alt="Task board with autopilot" /><br /><b>Task board with autopilot</b> — the cards you choose get done, each in its own copy, checked with your tests</td>
     <td><img src="assets/screens/guardrails.jpg" alt="Guardrails" /><br /><b>Guardrails</b> — risky commands wait for your OK, or run in autonomous mode</td>
+  </tr>
+  <tr>
+    <td><img src="assets/screens/architecture.jpg" alt="Architecture" /><br /><b>Architecture</b> — your modules as a map, with the agents where they work</td>
+    <td><img src="assets/screens/globe.jpg" alt="Globe" /><br /><b>Globe</b> — the code of your project as a globe you can turn</td>
+  </tr>
+  <tr>
+    <td><img src="assets/screens/control-room.jpg" alt="Control room" /><br /><b>Control room</b> — what needs you, running work, results and conflicts at a glance</td>
+    <td><img src="assets/screens/preview.jpg" alt="Live preview" /><br /><b>Live preview</b> — the result right next to your agents</td>
+  </tr>
+  <tr>
     <td><img src="assets/screens/usage.jpg" alt="Usage" /><br /><b>Usage</b> — tokens of every CLI from local logs, with API value</td>
-  </tr>
-  <tr>
-    <td><img src="assets/screens/preview.jpg" alt="Preview" /><br /><b>Live preview</b> — the result right next to your agents</td>
-    <td><img src="assets/screens/atlas.jpg" alt="Atlas" /><br /><b>Atlas</b> — your project as a brain map: which agent works in which area</td>
-  </tr>
-  <tr>
-    <td><img src="assets/screens/code-graph.jpg" alt="Code graph" /><br /><b>Code graph</b> — functions, calls and imports as a map, built locally with <a href="https://github.com/Graphify-Labs/graphify">Graphify</a></td>
-    <td><img src="assets/screens/styles.jpg" alt="Styles" /><br /><b>Three looks</b> — OpenCognit, Graphit and Light</td>
+    <td><img src="assets/screens/setup.jpg" alt="Setup" /><br /><b>Setup</b> — install agents and sign in with a click; five styles</td>
   </tr>
 </table>
 
