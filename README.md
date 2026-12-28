@@ -6,7 +6,7 @@
 
 **The ADE for your coding agents.**
 
-Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side — locally, with the subscriptions you already have.
+Run Claude Code, Codex, Gemini, Kimi and more side by side, as conversations or in real terminals — locally, with the subscriptions you already have.
 
 [![Latest release](https://img.shields.io/github/v/release/OpenCognitOS/opencognit-releases?color=d8b46a&label=release)](https://github.com/OpenCognitOS/opencognit-releases/releases/latest)
 [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fopencognit.com%2Fstats.json&query=%24.downloads&label=downloads&color=d8b46a)](https://github.com/OpenCognitOS/opencognit-releases/releases)
@@ -15,7 +15,7 @@ Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side �
 
 **[⬇ Download for Linux](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-x86_64.AppImage)** · **[⬇ Download for Windows](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-windows-setup.exe)** · [.deb](https://github.com/OpenCognitOS/opencognit-releases/releases/latest/download/OpenCognit-linux-amd64.deb) · [All releases](https://github.com/OpenCognitOS/opencognit-releases/releases)
 
-**macOS** (Apple Silicon, beta) — in Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
+**macOS** (Apple Silicon, beta) — in Terminal: `curl -fsSL https://opencognit.com/mac.sh | sh`
 
 
 ⭐ **Like it? [Star OpenCognit on GitHub](https://github.com/OpenCognit/OpenCognit)** — it helps others find it.
@@ -45,6 +45,10 @@ a tool missing in one CLI, outdated decisions in the project memory. One click h
   <tr>
     <td width="50%"><img src="assets/screens/grid.jpg" alt="Grid" /><br /><b>Grid</b> — every agent in a real terminal, side by side</td>
     <td width="50%"><img src="assets/screens/orchestrator.jpg" alt="Orchestrator" /><br /><b>Orchestrator</b> — describe a goal, it hands out the work</td>
+  </tr>
+  <tr>
+    <td><img src="assets/screens/chat.jpg" alt="Conversation" /><br /><b>Conversations</b> — change a message and go on from there, queue the next one, see what the agent has touched</td>
+    <td><img src="assets/screens/live-board.jpg" alt="Live board" /><br /><b>Live board</b> — who works on what, who is free and who waits for you</td>
   </tr>
   <tr>
     <td><img src="assets/screens/tasks.jpg" alt="Task board with autopilot" /><br /><b>Task board with autopilot</b> — the cards you choose get done, each in its own copy, checked with your tests</td>
@@ -79,16 +83,16 @@ Grab the latest version from **[Releases](../../releases/latest)**:
 | Linux (any distro) | `OpenCognit-<version>-x86_64.AppImage` — make it executable, then run it |
 | Debian / Ubuntu | `OpenCognit-<version>-amd64.deb` — `sudo apt install ./OpenCognit-<version>-amd64.deb` |
 | Windows 10/11 | `OpenCognit-Setup-<version>.exe` — not signed yet: on a SmartScreen warning click „More info“ → „Run anyway“ |
-| macOS (Apple Silicon, beta) | In Terminal: `curl -fsSL https://opencognit.com/install.sh \| sh` — checks the download and puts OpenCognit into Applications; run it again to update |
+| macOS (Apple Silicon, beta) | In Terminal: `curl -fsSL https://opencognit.com/mac.sh \| sh` — checks the download and puts OpenCognit into Applications; run it again to update |
 
 The app checks this page for new versions and offers updates itself — nothing else is sent.
 
 ## Requirements
 
 - **Linux or Windows 10/11, 64-bit (x86_64)**, or **macOS on Apple Silicon** (M1 or newer, beta) — Intel Macs and Linux/Windows on ARM not yet supported
-- **At least one coding CLI**, installed and logged in: Claude Code, Codex, Gemini CLI, Kimi Code or
-  Hermes (they bring their own needs, usually Node.js; Hermes uses Python)
-- **Git** — recommended for snapshots, worktrees, variants and the review card
+- **At least one coding CLI**: Claude Code, Codex, Gemini CLI, Kimi Code, Hermes and more. The setup installs them
+  with a click, with Node.js where it is missing, and leads on to the sign-in
+- **Git** — recommended for snapshots, worktrees, variants and the review card. The setup offers it if it is missing
   (the `.deb` installs it for you)
 - Optional: GitHub CLI (`gh`) for pull requests
 
