@@ -26,9 +26,9 @@ jobs:
       fail-fast: false
       matrix:
         os: [windows-latest, macos-latest]
-        shard: [1, 2]
+        shard: [1, 2, 3, 4]
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 120
+    timeout-minutes: 60
     steps:
       - run: git config --global core.autocrlf false
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -42,7 +42,7 @@ jobs:
           node-version: 22
           package-manager-cache: false
       - run: npm ci --silent
-      - run: node scripts/public-ci.mjs check ${{ matrix.shard }}/2
+      - run: node scripts/public-ci.mjs check ${{ matrix.shard }}/4
       # Encrypted, see scripts/public-ci.mjs of the app
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
