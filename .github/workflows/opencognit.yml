@@ -1,0 +1,84 @@
+# Checks and builds OpenCognit for Linux, Windows and macOS. The source is private; what comes out of a build is the
+# draft of a release in this repository. Started by hand only.
+name: OpenCognit
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Commit, branch or tag of the app
+        required: true
+      mode:
+        description: check = tests, release = installers into a draft
+        type: choice
+        options: [check, release]
+        default: check
+
+permissions: {}
+
+concurrency:
+  group: opencognit-${{ inputs.mode }}
+
+jobs:
+  check:
+    if: inputs.mode == 'check'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+        shard: [1, 2]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    steps:
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: OpenCognitOS/opencognit-desktop
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.DESKTOP_READ_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - run: npm ci --silent
+      - run: node scripts/public-ci.mjs check ${{ matrix.shard }}/2
+      # Encrypted, see scripts/public-ci.mjs of the app
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: logs-${{ matrix.os }}-${{ matrix.shard }}
+          path: logs.sealed
+          retention-days: 1
+
+  release:
+    if: inputs.mode == 'release'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: OpenCognitOS/opencognit-desktop
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.DESKTOP_READ_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - run: npm ci --silent
+      - run: node scripts/public-ci.mjs release
+        env:
+          RELEASE_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: logs-${{ matrix.os }}
+          path: logs.sealed
+          retention-days: 1
