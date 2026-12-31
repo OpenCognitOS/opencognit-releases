@@ -25,9 +25,9 @@ Run Claude Code, Codex, Gemini, Kimi and more side by side, as conversations or 
 ---
 
 <p align="center">
-  <img src="assets/screens/neurons.webp" width="820" alt="Neurons: your code as a map, agents working on it" />
+  <img src="assets/screens/grid.jpg" width="900" alt="Grid: coding agents side by side" />
   <br />
-  <sub><b>Neurons</b> — your code as a map, grouped by imports; agents show up where they work, and you see two of them on the same file before it becomes a conflict</sub>
+  <sub><b>Grid</b> — every agent in a real terminal or as a conversation, side by side</sub>
 </p>
 
 ## One harness for every agent
@@ -43,28 +43,24 @@ a tool missing in one CLI, outdated decisions in the project memory. One click h
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screens/grid.jpg" alt="Grid" /><br /><b>Grid</b> — every agent in a real terminal, side by side</td>
-    <td width="50%"><img src="assets/screens/orchestrator.jpg" alt="Orchestrator" /><br /><b>Orchestrator</b> — describe a goal, it hands out the work</td>
+    <td width="50%" valign="top"><img src="assets/screens/chat.jpg" alt="Proof below the answer" /><br /><b>Proof below the answer</b> — what the tests and commands really showed, with the files that changed</td>
+    <td width="50%" valign="top"><img src="assets/screens/orchestrator.jpg" alt="Orchestrator" /><br /><b>Orchestrator</b> — describe a goal, it hands out the work and reports back</td>
   </tr>
   <tr>
-    <td><img src="assets/screens/chat.jpg" alt="Conversation" /><br /><b>Conversations</b> — change a message and go on from there, queue the next one, see what the agent has touched</td>
-    <td><img src="assets/screens/live-board.jpg" alt="Live board" /><br /><b>Live board</b> — who works on what, who is free and who waits for you</td>
+    <td width="50%" valign="top"><img src="assets/screens/live-board.jpg" alt="Task board with autopilot" /><br /><b>Task board with autopilot</b> — the cards you choose get done, each in its own copy, checked with your tests</td>
+    <td width="50%" valign="top"><img src="assets/screens/guardrails.jpg" alt="Guardrails" /><br /><b>Guardrails</b> — risky commands wait for your OK, or run in autonomous mode</td>
   </tr>
   <tr>
-    <td><img src="assets/screens/tasks.jpg" alt="Task board with autopilot" /><br /><b>Task board with autopilot</b> — the cards you choose get done, each in its own copy, checked with your tests</td>
-    <td><img src="assets/screens/guardrails.jpg" alt="Guardrails" /><br /><b>Guardrails</b> — risky commands wait for your OK, or run in autonomous mode</td>
+    <td width="50%" valign="top"><img src="assets/screens/start.jpg" alt="Start" /><br /><b>Start</b> — open a project and put your team together, or leave the team to the orchestrator</td>
+    <td width="50%" valign="top"><img src="assets/screens/preview.jpg" alt="Live preview" /><br /><b>Live preview</b> — the result right next to your agents</td>
   </tr>
   <tr>
-    <td><img src="assets/screens/architecture.jpg" alt="Architecture" /><br /><b>Architecture</b> — your modules as a map, with the agents where they work</td>
-    <td><img src="assets/screens/globe.jpg" alt="Globe" /><br /><b>Globe</b> — the code of your project as a globe you can turn</td>
+    <td width="50%" valign="top"><img src="assets/screens/architecture.jpg" alt="Architecture" /><br /><b>Architecture</b> — your modules as a map, with the agents where they work</td>
+    <td width="50%" valign="top"><img src="assets/screens/neurons.jpg" alt="Neurons" /><br /><b>Neurons</b> — reads and edits as pulses, and a warning when two agents share a file</td>
   </tr>
   <tr>
-    <td><img src="assets/screens/control-room.jpg" alt="Control room" /><br /><b>Control room</b> — what needs you, running work, results and conflicts at a glance</td>
-    <td><img src="assets/screens/preview.jpg" alt="Live preview" /><br /><b>Live preview</b> — the result right next to your agents</td>
-  </tr>
-  <tr>
-    <td><img src="assets/screens/usage.jpg" alt="Usage" /><br /><b>Usage</b> — tokens of every CLI from local logs, with API value</td>
-    <td><img src="assets/screens/setup.jpg" alt="Setup" /><br /><b>Setup</b> — install agents and sign in with a click; five styles</td>
+    <td width="50%" valign="top"><img src="assets/screens/usage.jpg" alt="Usage" /><br /><b>Usage</b> — tokens of every CLI from local logs, with API value</td>
+    <td width="50%" valign="top"><img src="assets/screens/editor.jpg" alt="Editor" /><br /><b>Editor</b> — your files, the changes of the agents and Git in the same window</td>
   </tr>
 </table>
 
