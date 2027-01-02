@@ -92,11 +92,6 @@ The app checks this page for new versions and offers updates itself — nothing 
   (the `.deb` installs it for you)
 - Optional: GitHub CLI (`gh`) for pull requests
 
-> [!TIP]
-> **AppImage won't start?** Newer Ubuntu versions don't ship FUSE 2 anymore:
-> `sudo apt install libfuse2t64` (Ubuntu 24.04) or `sudo apt install libfuse2` (22.04).
-> The `.deb` doesn't need it.
-
 ## Feedback & bugs
 
 - **Bug report:** [open an issue](https://github.com/OpenCognit/OpenCognit/issues/new/choose) with what you
